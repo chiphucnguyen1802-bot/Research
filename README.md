@@ -44,3 +44,6 @@ Add AI players.
 Allow custom target score.
 
 Add graphical interface with pygame. 
+Author
+
+Nguyen Chi Phuc, 2025
